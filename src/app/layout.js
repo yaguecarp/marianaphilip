@@ -1,4 +1,3 @@
-"use client";
 import "./globals.css";
 import { Inter, Cinzel, Poppins, Tangerine } from "next/font/google";
 
